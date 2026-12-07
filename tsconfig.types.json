@@ -5,7 +5,12 @@
     "declaration": true,
     "emitDeclarationOnly": true,
     "outDir": "types",
-    "rootDir": "src"
+    "rootDir": "src",
+    "types": [
+      "node"
+    ]
   },
-  "include": ["src/**/*.js"]
+  "include": [
+    "src/**/*.js"
+  ]
 }
